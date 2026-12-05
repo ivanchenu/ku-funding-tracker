@@ -1,0 +1,26 @@
+{
+  "_note": "SYNTHETIC sample data shaped like the NIH RePORTER v2 reply. IDs, people, UEIs and amounts are made up.",
+  "meta": {"total": 4, "offset": 0, "limit": 500},
+  "results": [
+    {"appl_id": 11000001, "project_num": "5R01CA999001-03", "fiscal_year": 2024, "award_amount": 560000, "activity_code": "R01",
+     "organization": {"org_name": "UNIVERSITY OF KANSAS MEDICAL CENTER", "org_city": "KANSAS CITY", "org_state": "KS", "dept_type": "INTERNAL MEDICINE/MEDICINE", "org_ueis": ["FAKEUEIKUMRI"], "primary_uei": "FAKEUEIKUMRI"},
+     "agency_ic_admin": {"code": "CA", "abbreviation": "NCI", "name": "National Cancer Institute"},
+     "principal_investigators": [{"full_name": "Morgan Q Testcase", "first_name": "Morgan", "last_name": "Testcase", "is_contact_pi": true}],
+     "project_title": "Targeting metabolic pathways in pancreatic tumors", "project_start_date": "2022-07-01T00:00:00", "project_end_date": "2027-06-30T00:00:00"},
+    {"appl_id": 10800001, "project_num": "5R01CA999001-02", "fiscal_year": 2023, "award_amount": 560000, "activity_code": "R01",
+     "organization": {"org_name": "UNIVERSITY OF KANSAS MEDICAL CENTER", "org_city": "KANSAS CITY", "org_state": "KS", "dept_type": "INTERNAL MEDICINE/MEDICINE", "org_ueis": ["FAKEUEIKUMRI"], "primary_uei": "FAKEUEIKUMRI"},
+     "agency_ic_admin": {"code": "CA", "abbreviation": "NCI", "name": "National Cancer Institute"},
+     "principal_investigators": [{"full_name": "Morgan Q Testcase", "first_name": "Morgan", "last_name": "Testcase", "is_contact_pi": true}],
+     "project_title": "Targeting metabolic pathways in pancreatic tumors", "project_start_date": "2022-07-01T00:00:00", "project_end_date": "2027-06-30T00:00:00"},
+    {"appl_id": 11000002, "project_num": "1R21AG999002-01", "fiscal_year": 2024, "award_amount": 200000, "activity_code": "R21",
+     "organization": {"org_name": "UNIVERSITY OF KANSAS LAWRENCE", "org_city": "LAWRENCE", "org_state": "KS", "dept_type": "BIOCHEMISTRY", "org_ueis": ["FAKEUEIKUCR1"], "primary_uei": "FAKEUEIKUCR1"},
+     "agency_ic_admin": {"code": "AG", "abbreviation": "NIA", "name": "National Institute on Aging"},
+     "principal_investigators": [{"full_name": "Taylor R Mockdata", "first_name": "Taylor", "last_name": "Mockdata", "is_contact_pi": true}],
+     "project_title": "Protein aggregation in aging neurons", "project_start_date": "2024-04-01T00:00:00", "project_end_date": "2026-03-31T00:00:00"},
+    {"appl_id": 11000003, "project_num": "1R01AI999003-01", "fiscal_year": 2024, "award_amount": 450000, "activity_code": "R01",
+     "organization": {"org_name": "KANSAS STATE UNIVERSITY", "org_city": "MANHATTAN", "org_state": "KS", "dept_type": "VETERINARY SCIENCES", "org_ueis": ["FAKEUEIKSTAT"], "primary_uei": "FAKEUEIKSTAT"},
+     "agency_ic_admin": {"code": "AI", "abbreviation": "NIAID", "name": "National Institute of Allergy and Infectious Diseases"},
+     "principal_investigators": [{"full_name": "Jamie Fixture", "first_name": "Jamie", "last_name": "Fixture", "is_contact_pi": true}],
+     "project_title": "Zoonotic virus surveillance", "project_start_date": "2024-02-01T00:00:00", "project_end_date": "2029-01-31T00:00:00"}
+  ]
+}

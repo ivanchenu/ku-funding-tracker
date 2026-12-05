@@ -1,0 +1,11 @@
+{
+  "_note": "SYNTHETIC sample data shaped like the NSF Award Search API reply. IDs, people, UEIs and amounts are made up.",
+  "response": {
+    "award": [
+      {"id": "2399001", "title": "Collaborative Research: Ice-Penetrating Radar Surveys of the Greenland Ice Sheet", "agency": "NSF", "awardeeName": "University of Kansas Center for Research Inc", "awardeeStateCode": "KS", "awardeeCity": "LAWRENCE", "ueiNumber": "FAKEUEIKUCR1", "fundsObligatedAmt": "450000", "estimatedTotalAmt": "450000", "date": "07/20/2024", "startDate": "08/01/2024", "expDate": "07/31/2027", "piFirstName": "Avery", "piLastName": "Example", "fundProgramName": "ANS-Arctic Natural Sciences"},
+      {"id": "2399002", "title": "CAREER: Machine Learning for Resilient Wireless Networks", "agency": "NSF", "awardeeName": "University of Kansas Center for Research Inc", "awardeeStateCode": "KS", "awardeeCity": "LAWRENCE", "ueiNumber": "FAKEUEIKUCR1", "fundsObligatedAmt": "520000", "estimatedTotalAmt": "520000", "date": "02/10/2024", "startDate": "03/01/2024", "expDate": "02/28/2029", "piFirstName": "Jordan", "piLastName": "Sample", "fundProgramName": "CNS-Networking Technology and Systems"},
+      {"id": "2399003", "title": "Wheat Genomics for Drought Tolerance", "agency": "NSF", "awardeeName": "Kansas State University", "awardeeStateCode": "KS", "awardeeCity": "MANHATTAN", "ueiNumber": "FAKEUEIKSTAT", "fundsObligatedAmt": "900000", "estimatedTotalAmt": "900000", "date": "06/01/2024", "startDate": "07/01/2024", "expDate": "06/30/2028", "piFirstName": "Riley", "piLastName": "Placeholder", "fundProgramName": "Plant Genome Research Project"},
+      {"id": "2399004", "title": "Neural Circuit Dynamics During Motor Learning", "agency": "NSF", "awardeeName": "University of Kansas Medical Center", "awardeeStateCode": "KS", "awardeeCity": "KANSAS CITY", "ueiNumber": "FAKEUEIKUMC1", "fundsObligatedAmt": "300000", "estimatedTotalAmt": "300000", "date": "08/15/2023", "startDate": "09/01/2023", "expDate": "08/31/2026", "piFirstName": "Casey", "piLastName": "Demo", "fundProgramName": "Neural Systems"}
+    ]
+  }
+}
